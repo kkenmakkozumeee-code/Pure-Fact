@@ -1,0 +1,6 @@
+{
+  "name": "PURE-FACT — Specialized Cleaning Service",
+  "description": "Specialized cleaning service platform and order management system for shoes, bags, hats, and helmets around FEB UI, Universitas Indonesia, Depok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
